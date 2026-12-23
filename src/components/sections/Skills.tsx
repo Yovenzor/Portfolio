@@ -20,7 +20,7 @@ export function Skills() {
 
   return (
     <Section id="competencias">
-      <SectionHeading index="03" label={t.skills.label} title={t.skills.title} intro={t.skills.intro} accent="teal" />
+      <SectionHeading title={t.skills.title} intro={t.skills.intro} />
 
       <div className="mt-12 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
         {t.skills.categories.map((category, categoryIndex) => (

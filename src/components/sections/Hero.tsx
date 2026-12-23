@@ -3,13 +3,11 @@ import { useRef } from "react";
 import { ArrowDownRight, ArrowUpRight } from "lucide-react";
 import { HeroDiagram } from "@/components/HeroDiagram";
 import { useT } from "@/i18n";
-import { siteConfig } from "@/content/site";
 
 /**
- * Hero: name, title, statement, intro, two actions and the single-line
- * diagram visual, floating on soft coral/honey color orbs. Spacious rather
- * than forced full-screen, so it never clips on short viewports or with
- * Arabic text.
+ * Hero: name, statement, intro, two actions and the single-line
+ * diagram visual. Spacious rather than forced full-screen, so it never
+ * clips on short viewports or with Arabic text.
  */
 export function Hero() {
   const t = useT();
@@ -48,39 +46,15 @@ export function Hero() {
         <div className="grid items-start gap-12 lg:grid-cols-[1.08fr_0.92fr] lg:gap-16">
           {/* ── copy column ─────────────────────────────────── */}
           <div>
-            {siteConfig.showAvailability && (
-              <motion.p
-                {...rise(0)}
-                className="inline-flex items-center gap-2.5 rounded-full border border-brand/25 bg-brand/[0.07] px-3.5 py-1.5 font-mono text-[11px] uppercase tracking-[0.16em] text-brand"
-              >
-                <span className="relative flex size-1.5" aria-hidden="true">
-                  <span className="absolute inline-flex size-full animate-ping rounded-full bg-brand opacity-70" />
-                  <span className="relative inline-flex size-1.5 rounded-full bg-brand" />
-                </span>
-                {t.hero.availability}
-              </motion.p>
-            )}
-
             <motion.h1
-              {...rise(0.08)}
-              className="font-display mt-6 text-[2.75rem] font-medium leading-[1.04] tracking-tight text-foreground sm:text-6xl xl:text-[4.5rem]"
+              {...rise(0)}
+              className="font-display text-[2.75rem] font-medium leading-[1.04] tracking-tight text-foreground sm:text-6xl xl:text-[4.5rem]"
             >
               Yovenzor Singh
             </motion.h1>
 
             <motion.p
-              {...rise(0.16)}
-              className="mt-4 font-mono text-[11px] uppercase leading-relaxed tracking-[0.16em] text-muted-foreground sm:text-xs"
-            >
-              {t.hero.role.split("·")[0]?.trim()}
-              <span className="mx-2 text-brand" aria-hidden="true">
-                |
-              </span>
-              {t.hero.role.split("·")[1]?.trim()}
-            </motion.p>
-
-            <motion.p
-              {...rise(0.24)}
+              {...rise(0.08)}
               className="font-display mt-7 max-w-2xl text-balance text-xl font-medium leading-snug tracking-tight sm:text-2xl md:text-[1.75rem] md:leading-[1.3]"
             >
               {t.hero.headlineA}{" "}
@@ -88,13 +62,13 @@ export function Hero() {
             </motion.p>
 
             <motion.p
-              {...rise(0.32)}
+              {...rise(0.16)}
               className="mt-5 max-w-xl text-[15px] leading-relaxed text-muted-foreground md:text-base"
             >
               {t.hero.intro}
             </motion.p>
 
-            <motion.div {...rise(0.4)} className="mt-9 flex flex-wrap items-center gap-3">
+            <motion.div {...rise(0.24)} className="mt-9 flex flex-wrap items-center gap-3">
               <a
                 href="#proyectos"
                 className="group inline-flex h-11 items-center gap-2 rounded-full bg-brand px-6 text-sm font-semibold text-brand-foreground shadow-lg shadow-brand/15 outline-none transition-all hover:brightness-105 focus-visible:ring-2 focus-visible:ring-ring/60 focus-visible:ring-offset-2 focus-visible:ring-offset-background"
@@ -113,7 +87,7 @@ export function Hero() {
 
             {/* factual meta row */}
             <motion.dl
-              {...rise(0.48)}
+              {...rise(0.32)}
               className="mt-10 grid max-w-lg grid-cols-3 gap-4 border-t border-line pt-6"
             >
               {[
@@ -132,11 +106,8 @@ export function Hero() {
           </div>
 
           {/* ── visual column ───────────────────────────────── */}
-          {/* Top-aligned with the copy column, then nudged so the card's top
-              edge lands exactly on the H1 (availability pill ≈ 30px + mt-6). */}
           <motion.div
             ref={artRef}
-            className="lg:mt-[54px]"
             style={reduce ? undefined : { y: artY }}
             initial={reduce ? { opacity: 1 } : { opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
@@ -145,25 +116,6 @@ export function Hero() {
             <HeroDiagram caption={t.hero.visualCaption} />
           </motion.div>
         </div>
-
-        {/* scroll indicator */}
-        <motion.a
-          {...rise(0.7)}
-          href="#sobre-mi"
-          className="mt-14 flex items-center gap-3 text-muted-foreground outline-none transition-colors hover:text-foreground focus-visible:ring-2 focus-visible:ring-ring/60 md:mt-16"
-          aria-label={t.hero.scroll}
-        >
-          <span className="flex size-8 items-center justify-center rounded-full border border-line-strong">
-            <motion.span
-              animate={reduce ? {} : { y: [0, 4, 0] }}
-              transition={{ duration: 1.8, repeat: Infinity, ease: "easeInOut" }}
-              className="block size-1 rounded-full bg-brand"
-            />
-          </span>
-          <span className="font-mono text-[10px] uppercase tracking-[0.2em]">
-            {t.hero.scroll}
-          </span>
-        </motion.a>
       </div>
     </section>
   );

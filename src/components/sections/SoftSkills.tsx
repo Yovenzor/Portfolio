@@ -29,7 +29,7 @@ export function SoftSkills() {
 
   return (
     <Section id="competencias-personales" tone="raised">
-      <SectionHeading index="06" label={t.softSkills.label} title={t.softSkills.title} intro={t.softSkills.intro} accent="signal" />
+      <SectionHeading title={t.softSkills.title} intro={t.softSkills.intro} />
 
       <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
         {t.softSkills.items.map((item, index) => {

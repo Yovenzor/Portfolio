@@ -116,7 +116,7 @@ export function Contact() {
 
   return (
     <Section id="contacto" tone="raised">
-      <SectionHeading index="08" label={t.contact.label} title={t.contact.title} intro={t.contact.intro} accent="plum" />
+      <SectionHeading title={t.contact.title} intro={t.contact.intro} />
 
       <div className="mt-12 grid gap-8 lg:grid-cols-[0.9fr_1.1fr] lg:gap-12">
         {/* ── final CTA + channels ───────────────────────────── */}

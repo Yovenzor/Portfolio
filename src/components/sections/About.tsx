@@ -45,7 +45,7 @@ export function About() {
 
         {/* text */}
         <div className="order-1 lg:order-2">
-          <SectionHeading index="01" label={t.about.label} title={t.about.title} accent="brand" />
+          <SectionHeading title={t.about.title} />
 
           <Reveal delay={0.05}>
             <p className="font-display mt-6 text-lg leading-snug tracking-tight text-foreground/90 md:text-xl">

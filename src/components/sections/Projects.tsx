@@ -17,13 +17,7 @@ export function Projects() {
 
   return (
     <Section id="proyectos" tone="raised">
-      <SectionHeading
-        index="04"
-        label={t.projects.label}
-        title={t.projects.title}
-        intro={t.projects.intro}
-        accent="plum"
-      />
+      <SectionHeading title={t.projects.title} intro={t.projects.intro} />
 
       <div className="mt-12 grid gap-6 sm:grid-cols-2 xl:grid-cols-3">
         {/* The PLC ficha is kept out of the gallery for now (the data still

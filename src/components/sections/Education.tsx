@@ -19,7 +19,7 @@ export function Education() {
 
   return (
     <Section id="formacion" tone="raised">
-      <SectionHeading index="02" label={t.education.label} title={t.education.title} intro={t.education.intro} accent="signal" />
+      <SectionHeading title={t.education.title} intro={t.education.intro} />
 
       <div className="mt-12 grid gap-6 lg:grid-cols-[1.2fr_0.8fr]">
         {/* main card */}

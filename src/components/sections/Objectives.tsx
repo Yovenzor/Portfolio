@@ -12,7 +12,7 @@ export function Objectives() {
     <Section id="objetivos">
       <div className="grid gap-10 lg:grid-cols-[1fr_0.9fr] lg:gap-16">
         <div>
-          <SectionHeading index="07" label={t.objectives.label} title={t.objectives.title} accent="teal" />
+          <SectionHeading title={t.objectives.title} />
           <Reveal delay={0.05}>
             <div className="mt-6 space-y-4 text-[15px] leading-relaxed text-muted-foreground md:text-base">
               {t.objectives.paragraphs.map((paragraph) => (
