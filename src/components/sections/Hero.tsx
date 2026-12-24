@@ -6,8 +6,8 @@ import { useT } from "@/i18n";
 
 /**
  * Hero: name, statement, intro, two actions and the single-line
- * diagram visual. Spacious rather than forced full-screen, so it never
- * clips on short viewports or with Arabic text.
+ * diagram visual. Fills the first screen and centers its content; it
+ * grows past the viewport on short screens or with Arabic text.
  */
 export function Hero() {
   const t = useT();
@@ -30,7 +30,7 @@ export function Hero() {
   return (
     <section
       id="inicio"
-      className="relative scroll-mt-20 overflow-hidden pt-28 pb-16 md:scroll-mt-24 md:pt-36 md:pb-24"
+      className="relative flex min-h-svh scroll-mt-20 items-center overflow-hidden pt-28 pb-12 md:scroll-mt-24 md:pt-32 md:pb-16"
       aria-label={t.nav.home}
     >
       {/* warm backdrop: floating color orbs */}
