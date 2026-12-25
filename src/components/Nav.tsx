@@ -31,6 +31,7 @@ export function Nav() {
 
   const [active, setActive] = useState<string>("inicio");
   const [scrolled, setScrolled] = useState(false);
+  const [overHero, setOverHero] = useState(onHome);
   const [menuOpen, setMenuOpen] = useState(false);
   const [langOpen, setLangOpen] = useState(false);
   const langRef = useRef<HTMLDivElement>(null);
@@ -50,6 +51,34 @@ export function Nav() {
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
+
+  /* The hero is black, so the bar switches to its dark palette while the
+     hero still fills most of the viewport. */
+  useEffect(() => {
+    if (!onHome) return;
+    let raf = 0;
+    const measure = () => {
+      raf = 0;
+      const hero = document.getElementById("inicio");
+      const vh = window.innerHeight;
+      if (!hero) return setOverHero(false);
+      /* Full vortex hero: go light once the white flash fills the screen.
+         Static (reduced-motion) hero: go light as About takes over. */
+      const threshold = hero.offsetHeight > vh * 1.5 ? vh * 1.12 : vh * 0.72;
+      setOverHero(hero.getBoundingClientRect().bottom > threshold);
+    };
+    const onScroll = () => {
+      if (!raf) raf = requestAnimationFrame(measure);
+    };
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll);
+    return () => {
+      if (raf) cancelAnimationFrame(raf);
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", onScroll);
+    };
+  }, [onHome]);
 
   /* Active-section indicator (only meaningful on the single-page home). */
   useEffect(() => {
@@ -96,7 +125,7 @@ export function Nav() {
   });
 
   return (
-    <header className="fixed inset-x-0 top-0 z-50">
+    <header className={cn("fixed inset-x-0 top-0 z-50", onHome && overHero && "dark")}>
       <div
         className={cn(
           "transition-all duration-300",
