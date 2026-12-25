@@ -1,4 +1,4 @@
-import { CalendarDays, CheckCircle2, Layers } from "lucide-react";
+import { ArrowUpRight, CalendarDays, CheckCircle2, Layers } from "lucide-react";
 import { Section } from "@/components/Section";
 import { SectionHeading } from "@/components/SectionHeading";
 import { Reveal } from "@/components/Reveal";
@@ -52,6 +52,19 @@ export function Experience() {
               </li>
             ))}
           </ul>
+
+          <a
+            href="https://www.salesianssarria.com/"
+            target="_blank"
+            rel="noreferrer noopener"
+            className="group mt-6 inline-flex h-11 items-center gap-2 rounded-full bg-brand px-6 text-sm font-semibold text-brand-foreground shadow-lg shadow-brand/15 outline-none transition-all hover:brightness-105 focus-visible:ring-2 focus-visible:ring-ring/60 focus-visible:ring-offset-2 focus-visible:ring-offset-background"
+          >
+            {t.experience.website}
+            <ArrowUpRight
+              className="size-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+              aria-hidden="true"
+            />
+          </a>
         </Reveal>
 
         {/* skills developed */}

@@ -312,13 +312,13 @@ export const es = {
     itemTitle: "Prácticas en Salesians de Sarria",
     context: "Instituto Salesians de Sarria — prácticas curriculares",
     period: "Desde el 28 de septiembre · en curso",
+    website: "Visitar la web del centro",
     tasksLabel: "Tareas realizadas",
     tasks: [
-      "Ayudar a organizar y clasificar el material eléctrico",
-      "Desmontar e identificar componentes eléctricos",
-      "Ordenar cables, temporizadores y accesorios",
-      "Preparar y dejar listos los bancos de prácticas",
-      "Participar en actividades de mantenimiento del taller",
+      "Mantenimiento de material eléctrico",
+      "Organización de los pedidos eléctricos",
+      "Participación en actividades de mantenimiento del taller",
+      "Preparación de los bancos de prácticas",
     ],
     skillsTitle: "Competencias desarrolladas",
     skills: [

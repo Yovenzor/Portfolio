@@ -306,13 +306,13 @@ export const pt: Dictionary = {
     itemTitle: "Estágio em Salesians de Sarria",
     context: "Instituto Salesians de Sarria — estágio curricular",
     period: "Desde 28 de setembro · em curso",
+    website: "Visitar o site da escola",
     tasksLabel: "Tarefas realizadas",
     tasks: [
-      "Ajudar a organizar e classificar o material elétrico",
-      "Desmontar e identificar componentes elétricos",
-      "Ordenar cabos, temporizadores e acessórios",
-      "Preparar e deixar prontos os bancos de práticas",
-      "Participar em atividades de manutenção da oficina",
+      "Manutenção de material elétrico",
+      "Organização dos pedidos elétricos",
+      "Participação em atividades de manutenção da oficina",
+      "Preparação dos bancos de práticas",
     ],
     skillsTitle: "Competências desenvolvidas",
     skills: [

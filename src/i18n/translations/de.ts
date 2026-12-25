@@ -305,13 +305,13 @@ export const de: Dictionary = {
     itemTitle: "Praktikum in Salesians de Sarria",
     context: "Institut Salesians de Sarria — schulisches Praktikum",
     period: "Seit dem 28. September · läuft",
+    website: "Website der Schule besuchen",
     tasksLabel: "Ausgeführte Tätigkeiten",
     tasks: [
-      "Mithilfe beim Sortieren und Organisieren von Elektromaterial",
-      "Demontage und Identifikation elektrischer Komponenten",
-      "Sortieren von Kabeln, Zeitrelais und Zubehör",
-      "Vorbereiten der Übungsaufbauten für die nächsten Einheiten",
+      "Instandhaltung von Elektromaterial",
+      "Organisation der Elektrobestellungen",
       "Mitarbeit bei Instandhaltungsarbeiten in der Werkstatt",
+      "Vorbereitung der Übungsaufbauten",
     ],
     skillsTitle: "Entwickelte Kompetenzen",
     skills: [

@@ -307,13 +307,13 @@ export const fr: Dictionary = {
     itemTitle: "Stage à Salesians de Sarria",
     context: "Institut Salesians de Sarria — stage scolaire",
     period: "Depuis le 28 septembre · en cours",
+    website: "Visiter le site de l'école",
     tasksLabel: "Tâches réalisées",
     tasks: [
-      "Aider à organiser et classer le matériel électrique",
-      "Démonter et identifier des composants électriques",
-      "Trier les câbles, minuteries et accessoires",
-      "Prêter et préparer les bancs de pratique",
-      "Participer aux activités de maintenance de l'atelier",
+      "Maintenance du matériel électrique",
+      "Organisation des commandes électriques",
+      "Participation aux activités de maintenance de l'atelier",
+      "Préparation des bancs de pratique",
     ],
     skillsTitle: "Compétences développées",
     skills: [

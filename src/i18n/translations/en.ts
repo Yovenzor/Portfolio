@@ -306,13 +306,13 @@ export const en: Dictionary = {
     itemTitle: "Internship at Salesians de Sarria",
     context: "Salesians de Sarria institute — curricular internship",
     period: "Since September 28 · ongoing",
+    website: "Visit the school website",
     tasksLabel: "Tasks performed",
     tasks: [
-      "Helping to organise and classify electrical material",
-      "Stripping down and identifying electrical components",
-      "Sorting cables, timers and accessories",
-      "Preparing and setting up the training benches",
-      "Taking part in workshop maintenance activities",
+      "Maintenance of electrical material",
+      "Organisation of electrical orders",
+      "Participation in workshop maintenance activities",
+      "Preparation of the training benches",
     ],
     skillsTitle: "Skills developed",
     skills: [
