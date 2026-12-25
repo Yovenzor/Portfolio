@@ -124,30 +124,23 @@ export function Footer() {
       </div>
 
       {/*
-        Hands + name. The name sits in the gap between the two hands' fingers,
-        drawn as hollow outline letters. It stays behind the artwork, so a
-        fingertip that reaches across a letter stays in front. The same
-        redrawn artwork is used in both themes. No filters, shadow or overlay.
+        Hands + name. The same redrawn artwork is used in both themes, with
+        black linework that stays readable on the paper surface and on the ink
+        one. No filters, shadow or overlay.
       */}
       <div className="relative mt-8 overflow-hidden sm:mt-10">
-        <div className="relative mx-auto w-[96%] sm:w-[90%]">
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute inset-0 flex select-none items-center justify-center"
-          >
-            <span className="text-outline block text-center font-display text-[clamp(22px,6.8vw,104px)] font-medium leading-[0.86] tracking-[-0.03em]">
-              Yovenzor
-              <br />
-              Singh
-            </span>
-          </div>
-          <img
-            src={handsArt}
-            alt=""
-            aria-hidden="true"
-            className="relative block w-full select-none"
-          />
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-x-0 bottom-[0.3em] select-none whitespace-nowrap text-center font-display text-[clamp(34px,10.5vw,180px)] font-medium leading-[0.78] tracking-[-0.05em] text-foreground opacity-[0.07]"
+        >
+          Yovenzor Singh
         </div>
+        <img
+          src={handsArt}
+          alt=""
+          aria-hidden="true"
+          className="relative block -ml-[8%] w-[116%] max-w-none select-none sm:-ml-[2%] sm:w-[104%]"
+        />
       </div>
     </footer>
   );
