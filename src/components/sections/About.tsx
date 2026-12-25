@@ -11,7 +11,7 @@ export function About() {
   const t = useT();
 
   return (
-    <Section id="sobre-mi">
+    <Section id="sobre-mi" className="pt-4 md:pt-8 lg:pt-10">
       <div className="grid gap-12 lg:grid-cols-[0.85fr_1.15fr] lg:gap-16">
         {/* portrait placeholder */}
         <Reveal className="order-2 lg:order-1">

@@ -43,21 +43,17 @@ export default function Landing() {
 
       <Nav />
 
-      <main id="main-content" className="relative">
+      <main id="main-content">
         <Hero />
-        {/* Everything after the vortex hero sits above the fixed canvas and
-            above the white flash, so it slides up over the light. */}
-        <div className="relative z-30 bg-background">
-          <About />
-          <InterestsMarquee />
-          <Education />
-          <Skills />
-          <Projects />
-          <Experience />
-          <SoftSkills />
-          <Objectives />
-          <Contact />
-        </div>
+        <About />
+        <InterestsMarquee />
+        <Education />
+        <Skills />
+        <Projects />
+        <Experience />
+        <SoftSkills />
+        <Objectives />
+        <Contact />
       </main>
 
       <Footer />
