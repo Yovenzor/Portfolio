@@ -272,6 +272,12 @@
     color: transparent;
   }
 
+  /* Hollow display lettering: outline only, transparent inside */
+  .text-outline {
+    color: transparent;
+    -webkit-text-stroke: 1px color-mix(in oklab, var(--foreground) 42%, transparent);
+  }
+
   /* Soft color orbs behind heroes and bands */
   .orb {
     position: absolute;

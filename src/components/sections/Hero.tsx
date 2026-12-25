@@ -36,7 +36,6 @@ export function Hero() {
       {/* warm backdrop: floating color orbs */}
       <div className="orb orb-coral -top-24 -start-32 size-[26rem] opacity-70" aria-hidden="true" />
       <div className="orb orb-honey top-40 end-[-10rem] size-[22rem] opacity-60" aria-hidden="true" />
-      <div className="orb orb-teal bottom-[-12rem] start-1/3 size-[20rem] opacity-40" aria-hidden="true" />
       <div
         className="pointer-events-none absolute inset-x-0 top-0 h-px bg-linear-to-r from-transparent via-brand/50 to-transparent"
         aria-hidden="true"
@@ -58,7 +57,7 @@ export function Hero() {
               className="font-display mt-7 max-w-2xl text-balance text-xl font-medium leading-snug tracking-tight sm:text-2xl md:text-[1.75rem] md:leading-[1.3]"
             >
               {t.hero.headlineA}{" "}
-              <span className="text-gradient-warm">{t.hero.headlineB}</span>
+              <span className="text-brand">{t.hero.headlineB}</span>
             </motion.p>
 
             <motion.p
