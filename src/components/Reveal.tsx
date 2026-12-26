@@ -9,7 +9,7 @@ import type { ReactNode } from "react";
 export function Reveal({
   children,
   delay = 0,
-  y = 20,
+  y = 14,
   className,
   as = "div",
   variant = "rise",
@@ -27,9 +27,9 @@ export function Reveal({
   const hidden = reduce
     ? { opacity: 1 }
     : variant === "blur"
-      ? { opacity: 0, y: y * 0.6, filter: "blur(10px)" }
+      ? { opacity: 0, y: y * 0.6, filter: "blur(6px)" }
       : variant === "scale"
-        ? { opacity: 0, scale: 0.92 }
+        ? { opacity: 0, scale: 0.96 }
         : { opacity: 0, y };
 
   const shown = reduce
@@ -45,8 +45,8 @@ export function Reveal({
       className={className}
       initial={hidden}
       whileInView={shown}
-      viewport={{ once: true, margin: "-60px" }}
-      transition={{ duration: 0.6, delay, ease: [0.22, 0.61, 0.36, 1] }}
+      viewport={{ once: true, margin: "-40px" }}
+      transition={{ duration: 0.3, delay: delay * 0.6, ease: [0.22, 0.61, 0.36, 1] }}
     >
       {children}
     </MotionTag>

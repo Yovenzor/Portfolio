@@ -24,7 +24,7 @@ export function Hero() {
   const rise = (delay: number) => ({
     initial: reduce ? { opacity: 1 } : { opacity: 0, y: 24, filter: "blur(8px)" },
     animate: { opacity: 1, y: 0, filter: "blur(0px)" },
-    transition: { duration: 0.75, delay, ease: [0.22, 0.61, 0.36, 1] as const },
+    transition: { duration: 0.4, delay: delay * 0.6, ease: [0.22, 0.61, 0.36, 1] as const },
   });
 
   return (
@@ -110,7 +110,7 @@ export function Hero() {
             style={reduce ? undefined : { y: artY }}
             initial={reduce ? { opacity: 1 } : { opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.25, ease: [0.22, 0.61, 0.36, 1] }}
+            transition={{ duration: 0.45, delay: 0.15, ease: [0.22, 0.61, 0.36, 1] }}
           >
             <HeroDiagram caption={t.hero.visualCaption} />
           </motion.div>
