@@ -263,7 +263,6 @@ rebuilt per language *and per page* by `src/lib/seo.ts`, using the helpers in
 
 ## Deployment
 
-- **Vercel:** `vercel.json` provides the SPA rewrite (`/(.*) → /index.html`).
-- **Netlify / similar:** `netlify/_redirects` provides the same fallback (kept out of `public/` because Cloudflare Workers assets reject that rule as an infinite redirect; on Freebuff Sites the SPA fallback comes from `sites.manifest.json`).
+- **Freebuff Sites:** `sites.manifest.json` and `sites/worker.js` serve the build with SPA fallback and send `/` to `/es`.
 - Set `VITE_CONVEX_URL` to the production Convex deployment and push the Convex
   functions (`npx convex deploy`).
