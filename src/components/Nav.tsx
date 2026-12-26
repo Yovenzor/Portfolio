@@ -128,20 +128,21 @@ export function Nav() {
                   href={href(section.id)}
                   aria-current={isActive ? "true" : undefined}
                   className={cn(
-                    "relative rounded-md px-3 py-2 text-[13px] tracking-tight outline-none transition-colors focus-visible:ring-2 focus-visible:ring-ring/60",
+                    "relative rounded-lg px-3 py-2 text-[13px] tracking-tight outline-none transition-colors focus-visible:ring-2 focus-visible:ring-ring/60",
                     isActive
                       ? "text-foreground"
                       : "text-muted-foreground hover:text-foreground",
                   )}
                 >
-                  {t.nav[section.key as SectionKey]}
-                  <span
-                    aria-hidden="true"
-                    className={cn(
-                      "absolute inset-x-3 -bottom-0.5 h-px origin-center bg-brand transition-transform duration-300",
-                      isActive ? "scale-x-100" : "scale-x-0",
-                    )}
-                  />
+                  {isActive && (
+                    <motion.span
+                      layoutId="nav-active-pill"
+                      aria-hidden="true"
+                      className="absolute inset-0 rounded-lg bg-brand/12"
+                      transition={{ type: "spring", stiffness: 420, damping: 36, mass: 0.7 }}
+                    />
+                  )}
+                  <span className="relative z-10">{t.nav[section.key as SectionKey]}</span>
                 </a>
               );
             })}
