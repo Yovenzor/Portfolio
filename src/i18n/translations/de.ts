@@ -299,8 +299,6 @@ export const de: Dictionary = {
   experience: {
     label: "Erfahrung",
     title: "Praktische Erfahrung",
-    intro:
-      "Laufendes Ausbildungspraktikum im Institut Salesians de Sarria seit dem 28. September, im Rahmen meines Ausbildungsprogramms. Ich habe es noch nicht abgeschlossen und habe weiterhin keine bezahlte Berufserfahrung — ich sage das mit Stolz: Ich bin hier, um welche zu sammeln.",
     badge: "Ausbildungspraktikum · läuft",
     itemTitle: "Praktikum in Salesians de Sarria",
     context: "Institut Salesians de Sarria — schulisches Praktikum",

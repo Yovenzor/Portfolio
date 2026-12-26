@@ -300,8 +300,6 @@ export const en: Dictionary = {
   experience: {
     label: "Experience",
     title: "Practical experience",
-    intro:
-      "Ongoing training internship at Salesians de Sarria institute since September 28, as part of my training programme. I have not finished it yet, and I still have no paid professional experience — I say it with pride: I am here to start building it.",
     badge: "Training internship · ongoing",
     itemTitle: "Internship at Salesians de Sarria",
     context: "Salesians de Sarria institute — curricular internship",

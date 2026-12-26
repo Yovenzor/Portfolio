@@ -292,8 +292,6 @@ export const ar: Dictionary = {
   experience: {
     label: "الخبرة",
     title: "الخبرة التطبيقية",
-    intro:
-      "تدريب مهني جارٍ في معهد Salesians de Sarria منذ 28 سبتمبر، ضمن برنامجي التكويني. لم أنتهِ منه بعد، ولا أزال بلا خبرة مهنية مؤداة — وأقولها بفخر: أنا هنا لأبدأ في اكتسابها.",
     badge: "تدريب مهني · جارٍ",
     itemTitle: "تدريب في Salesians de Sarria",
     context: "معهد Salesians de Sarria — تدريب دراسي",

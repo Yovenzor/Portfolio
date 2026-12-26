@@ -306,8 +306,6 @@ export const es = {
   experience: {
     label: "Experiencia",
     title: "Experiencia práctica",
-    intro:
-      "Prácticas formativas en curso en el instituto Salesians de Sarria desde el 28 de septiembre, dentro de mi programa formativo. Todavía no las he terminado, y sigo sin tener experiencia laboral remunerada — lo digo con orgullo: estoy aquí para empezar a generarla.",
     badge: "Prácticas formativas · en curso",
     itemTitle: "Prácticas en Salesians de Sarria",
     context: "Instituto Salesians de Sarria — prácticas curriculares",

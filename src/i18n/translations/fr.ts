@@ -301,8 +301,6 @@ export const fr: Dictionary = {
   experience: {
     label: "Expérience",
     title: "Expérience pratique",
-    intro:
-      "Stage de formation en cours à l'institut Salesians de Sarria depuis le 28 septembre, dans le cadre de mon programme de formation. Je ne l'ai pas encore terminé et je n'ai toujours pas d'expérience professionnelle rémunérée — je le dis fièrement : je suis là pour commencer à en acquérir.",
     badge: "Stage de formation · en cours",
     itemTitle: "Stage à Salesians de Sarria",
     context: "Institut Salesians de Sarria — stage scolaire",

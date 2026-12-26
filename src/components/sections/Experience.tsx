@@ -13,7 +13,7 @@ export function Experience() {
 
   return (
     <Section id="experiencia">
-      <SectionHeading title={t.experience.title} intro={t.experience.intro} />
+      <SectionHeading title={t.experience.title} />
 
       <Reveal delay={0.08} className="mt-10">
         <span className="inline-flex items-center gap-2 rounded-full border border-signal/35 bg-signal/[0.08] px-3.5 py-1.5 font-mono text-[10px] uppercase tracking-[0.16em] text-signal">
