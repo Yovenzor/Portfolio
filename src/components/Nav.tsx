@@ -31,7 +31,6 @@ export function Nav() {
 
   const [active, setActive] = useState<string>("inicio");
   const [scrolled, setScrolled] = useState(false);
-  const [overHero, setOverHero] = useState(onHome);
   const [menuOpen, setMenuOpen] = useState(false);
   const [langOpen, setLangOpen] = useState(false);
   const langRef = useRef<HTMLDivElement>(null);
@@ -51,28 +50,6 @@ export function Nav() {
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
-
-  /* The home hero is a dark photo, so the bar turns light while it is in view. */
-  useEffect(() => {
-    if (!onHome) return;
-    let frame = 0;
-    const measure = () => {
-      frame = 0;
-      const hero = document.getElementById("inicio");
-      setOverHero(hero ? hero.getBoundingClientRect().bottom > 72 : false);
-    };
-    const onScroll = () => {
-      if (!frame) frame = requestAnimationFrame(measure);
-    };
-    frame = requestAnimationFrame(measure);
-    window.addEventListener("scroll", onScroll, { passive: true });
-    window.addEventListener("resize", onScroll);
-    return () => {
-      cancelAnimationFrame(frame);
-      window.removeEventListener("scroll", onScroll);
-      window.removeEventListener("resize", onScroll);
-    };
-  }, [onHome]);
 
   /* Active-section indicator (only meaningful on the single-page home). */
   useEffect(() => {
@@ -119,11 +96,11 @@ export function Nav() {
   });
 
   return (
-    <header className={cn("fixed inset-x-0 top-0 z-50", onHome && overHero && "dark")}>
+    <header className="fixed inset-x-0 top-0 z-50">
       <div
         className={cn(
           "transition-all duration-300",
-          menuOpen || (scrolled && !(onHome && overHero))
+          scrolled || menuOpen
             ? "border-b border-line bg-background/85 backdrop-blur-xl supports-[backdrop-filter]:bg-background/70"
             : "border-b border-transparent",
         )}
