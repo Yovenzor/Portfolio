@@ -400,7 +400,7 @@ export const es = {
   },
 
   footer: {
-    tagline: "Portfolio profesional · Barcelona, España",
+    tagline: "Portfolio profesional",
     note: "Sitio web personal en construcción continua.",
     rights: "© 2026 Yovenzor Singh. Todos los derechos reservados.",
     backToTop: "Volver arriba",

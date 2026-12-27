@@ -329,6 +329,31 @@
   }
 }
 
+/* Footer coordinates: a light sweeps across the text once per loop. */
+@keyframes coords-sweep {
+  from {
+    background-position: 100% 0;
+  }
+  to {
+    background-position: 0% 0;
+  }
+}
+.coords-sweep {
+  background-image: linear-gradient(
+    90deg,
+    var(--muted-foreground) 0%,
+    var(--muted-foreground) 38%,
+    var(--foreground) 50%,
+    var(--muted-foreground) 62%,
+    var(--muted-foreground) 100%
+  );
+  background-size: 300% 100%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  animation: coords-sweep 5s linear infinite;
+}
+
 /* Rows inside the bottom sheet rise in with a stagger. */
 @keyframes menu-rise {
   from {

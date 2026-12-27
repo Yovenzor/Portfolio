@@ -395,7 +395,7 @@ export const fr: Dictionary = {
   },
 
   footer: {
-    tagline: "Portfolio professionnel · Barcelone, Espagne",
+    tagline: "Portfolio professionnel",
     note: "Un site personnel en construction permanente.",
     rights: "© 2026 Yovenzor Singh. Tous droits réservés.",
     backToTop: "Retour en haut",
