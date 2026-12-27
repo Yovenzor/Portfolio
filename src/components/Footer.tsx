@@ -7,27 +7,6 @@ import { useLanguage, useT } from "@/i18n";
 import { localePath } from "@/lib/locale";
 
 /**
- * Location readout: Barcelona coordinates with a live dot and a light that
- * sweeps across the numbers. The coordinates are the same in every language,
- * so they stay left-to-right even in Arabic.
- */
-function FooterLocation() {
-  return (
-    <span
-      title="Barcelona"
-      className="inline-flex items-center gap-1.5 align-middle font-mono text-[11px] leading-none tracking-[0.08em]"
-      dir="ltr"
-    >
-      <span aria-hidden="true" className="relative flex size-1.5">
-        <span className="absolute inline-flex size-full animate-ping rounded-full bg-brand opacity-60" />
-        <span className="relative inline-flex size-1.5 rounded-full bg-brand" />
-      </span>
-      <span className="coords-sweep whitespace-nowrap">41.3874° N, 2.1686° E</span>
-    </span>
-  );
-}
-
-/**
  * Site footer: brand, section links and the two hands reaching toward each
  * other over the name. Colours come from the theme tokens, so the band turns
  * to warm paper in light mode and ink in dark mode; the hands drawing is the
@@ -59,13 +38,7 @@ export function Footer() {
               <img src={logoLight} alt={siteConfig.name} className="h-11 w-auto dark:hidden" />
               <img src={logoInk} alt={siteConfig.name} className="hidden h-11 w-auto dark:block" />
             </a>
-            <p className="mt-4 flex flex-wrap items-center gap-x-2 gap-y-1.5 text-sm leading-relaxed text-muted-foreground">
-              <span>{t.footer.tagline}</span>
-              <span aria-hidden="true" className="text-muted-foreground/40">
-                ·
-              </span>
-              <FooterLocation />
-            </p>
+            <p className="mt-4 text-sm leading-relaxed text-muted-foreground">{t.footer.tagline}</p>
             <p className="mt-1 text-sm leading-relaxed text-muted-foreground/70">
               {t.footer.note}
             </p>
@@ -136,11 +109,7 @@ export function Footer() {
         {/* legal */}
         <div className="mt-12 flex flex-col items-center gap-1.5 text-center sm:mt-14">
           <p className="text-xs text-muted-foreground/80">{t.footer.rights}</p>
-          <p className="flex flex-wrap items-center justify-center gap-x-1.5 gap-y-1 text-xs text-muted-foreground/50">
-            <span>{t.footer.tagline}</span>
-            <span aria-hidden="true">·</span>
-            <FooterLocation />
-          </p>
+          <p className="text-xs text-muted-foreground/50">{t.footer.tagline}</p>
           <a
             href={sectionHref("inicio")}
             className="group mt-2 inline-flex items-center gap-1.5 rounded-full border border-line-strong px-3 py-1 text-[10px] uppercase tracking-[0.14em] text-muted-foreground outline-none transition-colors hover:text-foreground focus-visible:ring-2 focus-visible:ring-ring/60"
