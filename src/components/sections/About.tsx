@@ -48,11 +48,7 @@ export function About() {
           <SectionHeading title={t.about.title} />
 
           <Reveal delay={0.05}>
-            <p className="font-display mt-6 text-lg leading-snug tracking-tight text-foreground/90 md:text-xl">
-              {t.about.lead}
-            </p>
-
-            <div className="mt-6 space-y-4 text-[15px] leading-relaxed text-muted-foreground md:text-base">
+            <div className="mt-5 space-y-4 text-[15px] leading-relaxed text-muted-foreground md:text-base">
               {t.about.paragraphs.map((paragraph, i) => (
                 <p key={i}>{paragraph}</p>
               ))}

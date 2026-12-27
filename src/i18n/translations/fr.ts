@@ -43,7 +43,6 @@ export const fr: Dictionary = {
   about: {
     label: "À propos",
     title: "Un électricien en formation",
-    lead: "J'apprends le métier par la pratique : concevoir, monter et entretenir une installation électrique sûre.",
     paragraphs: [
       "Je suis en deuxième année de formation professionnelle intermédiaire en installations électriques et automatismes au Jesuïtes El Clot, à Barcelone. Chaque semaine, je combine théorie en classe et travaux pratiques à l'atelier.",
       "Je m'intéresse aux installations électriques, à la maintenance électrique, à l'automatisation industrielle, aux circuits de commande et aux automates programmables (APC). J'aime comprendre le fonctionnement interne des systèmes.",

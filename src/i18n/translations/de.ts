@@ -43,7 +43,6 @@ export const de: Dictionary = {
   about: {
     label: "Über mich",
     title: "Elektriker in Ausbildung",
-    lead: "Ich lerne das Handwerk in der Praxis: Wie eine sichere Elektroinstallation geplant, gebaut und gewartet wird.",
     paragraphs: [
       "Ich besuche das zweite Jahr der mittleren beruflichen Ausbildung in Elektroinstallationen und automatischen Systemen am Jesuïtes El Clot in Barcelona. Jede Woche kombiniere ich Theorie im Klassenraum mit Praxisarbeit in der Werkstatt.",
       "Mich interessieren Elektroinstallationen, elektrotechnische Instandhaltung, industrielle Automatisierung, Steuerschaltungen und speicherprogrammierbare Steuerungen (SPS). Ich verstehe gern, wie Systeme von innen funktionieren.",

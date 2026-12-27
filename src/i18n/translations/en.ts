@@ -43,7 +43,6 @@ export const en: Dictionary = {
   about: {
     label: "About me",
     title: "An electrician in training",
-    lead: "I am learning the trade through practice: how a safe electrical installation is designed, built and maintained.",
     paragraphs: [
       "I am in my second year of the Intermediate Vocational Training programme in Electrical Installation and Automatic Systems at Jesuïtes El Clot, Barcelona. Every week I combine classroom theory with hands-on work in the workshop.",
       "I am interested in electrical installations, electrical maintenance, industrial automation, control circuits and programmable logic controllers (PLCs). I enjoy understanding how systems work from the inside.",

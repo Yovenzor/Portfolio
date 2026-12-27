@@ -43,7 +43,6 @@ export const pt: Dictionary = {
   about: {
     label: "Sobre mim",
     title: "Eletricista em formação",
-    lead: "Estou a aprender o ofício na prática: como se projeta, monta e mantém uma instalação elétrica segura.",
     paragraphs: [
       "Frequento o segundo ano de Formação Profissional Intermédia em Instalações Elétricas e Sistemas Automáticos no Jesuïtes El Clot, Barcelona. Todas as semanas combino teoria na sala de aula com trabalho prático na oficina.",
       "Interesso-me por instalações elétricas, manutenção elétrica, automação industrial, circuitos de comando e controladores lógicos programáveis (PLC). Gosto de perceber como os sistemas funcionam por dentro.",

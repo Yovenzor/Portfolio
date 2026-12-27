@@ -49,7 +49,6 @@ export const es = {
   about: {
     label: "Sobre mí",
     title: "Electricista en formación",
-    lead: "Estoy aprendiendo el oficio desde la práctica: cómo se diseña, se monta y se mantiene una instalación eléctrica segura.",
     paragraphs: [
       "Curso segundo grado medio de Grado Medio de Instalaciones Eléctricas y Automáticas en Jesuïtes El Clot, Barcelona. Cada semana combino teoría en el aula y trabajo práctico en el taller.",
       "Me interesan las instalaciones eléctricas, el mantenimiento eléctrico, la automatización industrial, los circuitos de mando y control y los autómatas programables (PLC). Disfruto entendiendo cómo funcionan los sistemas por dentro.",
