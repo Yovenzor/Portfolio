@@ -6,6 +6,7 @@ import {
   ArrowUpRight,
   CheckCircle2,
   FileText,
+  Github,
   Linkedin,
   Mail,
   Send,
@@ -104,6 +105,12 @@ export function Contact() {
       key: "linkedin",
       href: siteConfig.links.linkedin,
       icon: Linkedin,
+      external: true,
+    },
+    {
+      key: "github",
+      href: siteConfig.links.github,
+      icon: Github,
       external: true,
     },
     {

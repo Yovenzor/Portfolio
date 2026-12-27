@@ -25,6 +25,7 @@ export const siteConfig = {
   links: {
     email: "yovenzor2009@gmail.com",
     linkedin: "https://www.linkedin.com/in/yovenzor-singh-71a7463a7",
+    github: "https://github.com/Yovenzor",
     /** CV file served from public/ — real PDF, downloads on click. */
     cv: "/assets/Curriculum.pdf",
   },

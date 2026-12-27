@@ -364,6 +364,7 @@ export const es = {
     channels: {
       email: "Correo electrónico",
       linkedin: "LinkedIn",
+      github: "GitHub",
       cv: "Curriculum",
     },
     channelPending: "Pendiente de configurar",

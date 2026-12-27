@@ -358,6 +358,7 @@ export const pt: Dictionary = {
     channels: {
       email: "Correio eletrónico",
       linkedin: "LinkedIn",
+      github: "GitHub",
       cv: "CV em PDF",
     },
     channelPending: "Por configurar",

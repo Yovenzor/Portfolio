@@ -349,6 +349,7 @@ export const ar: Dictionary = {
     channels: {
       email: "البريد الإلكتروني",
       linkedin: "LinkedIn",
+      github: "GitHub",
       cv: "السيرة الذاتية (PDF)",
     },
     channelPending: "قيد الإعداد",
